@@ -1,4 +1,4 @@
-﻿{"type":"dsh-session-sync","version":2,"workspace":"ws-3a2e8ccb4f","inheritedEventCount":0,"session":{"version":4,"id":"session-57aadb8f-5ba4-4e9d-a51a-6ab4d2bfbcfd","createdAt":1794591720444,"isSeeded":false,"delegationDepth":0,"agentPreset":"standard"}}
+{"type":"dsh-session-sync","version":2,"workspace":"ws-3a2e8ccb4f","inheritedEventCount":0,"session":{"version":4,"id":"session-57aadb8f-5ba4-4e9d-a51a-6ab4d2bfbcfd","createdAt":1794591720444,"isSeeded":false,"delegationDepth":0,"agentPreset":"standard"}}
 {"type":"permission/preset","seq":0,"time":1794591720447,"data":{"preset":"workspace-write"}}
 {"type":"sandbox/mode","seq":1,"time":1794591720447,"data":{"mode":"workspace-write"}}
 {"type":"approval/policy","seq":2,"time":1794591720447,"data":{"policy":"ask"}}
